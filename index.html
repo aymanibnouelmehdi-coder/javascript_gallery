@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessible Interactive Photo Gallery</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="page-header">
+        <h1>Nature Photo Gallery</h1>
+        <p>Explore six nature photographs. Hover over a photo or focus it with the keyboard to preview it.</p>
+    </header>
+
+    <main>
+        <section aria-labelledby="gallery-heading">
+            <h2 id="gallery-heading">Photo gallery</h2>
+
+            <div id="image" class="preview" role="status" aria-live="polite">
+                Hover over an image below to display here
+            </div>
+
+            <div class="gallery">
+                <figure class="gallery-item"
+                    onmouseover="upDate(this.querySelector('img'))"
+                    onmouseleave="undo()"
+                    onfocus="upDate(this.querySelector('img'))"
+                    onblur="undo()">
+                    <img src="images/img1.jpg" alt="A turquoise mountain lake surrounded by evergreen trees and high rocky peaks.">
+                    <figcaption>Mountain lake</figcaption>
+                </figure>
+
+                <figure class="gallery-item"
+                    onmouseover="upDate(this.querySelector('img'))"
+                    onmouseleave="undo()"
+                    onfocus="upDate(this.querySelector('img'))"
+                    onblur="undo()">
+                    <img src="images/img2.jpg" alt="An autumn park with colorful trees reflected in a calm lake.">
+                    <figcaption>Autumn park</figcaption>
+                </figure>
+
+                <figure class="gallery-item"
+                    onmouseover="upDate(this.querySelector('img'))"
+                    onmouseleave="undo()"
+                    onfocus="upDate(this.querySelector('img'))"
+                    onblur="undo()">
+                    <img src="images/img3.jpg" alt="A clear alpine lake reflecting rugged green mountains beneath a cloudy blue sky.">
+                    <figcaption>Alpine lake</figcaption>
+                </figure>
+
+                <figure class="gallery-item"
+                    onmouseover="upDate(this.querySelector('img'))"
+                    onmouseleave="undo()"
+                    onfocus="upDate(this.querySelector('img'))"
+                    onblur="undo()">
+                    <img src="images/img4.jpg" alt="A wide view of rolling green countryside, fields, and a bright blue sky.">
+                    <figcaption>Green countryside</figcaption>
+                </figure>
+
+                <figure class="gallery-item"
+                    onmouseover="upDate(this.querySelector('img'))"
+                    onmouseleave="undo()"
+                    onfocus="upDate(this.querySelector('img'))"
+                    onblur="undo()">
+                    <img src="images/img5.jpg" alt="Purple wildflowers beside a blue lake with forested hills in the background.">
+                    <figcaption>Wildflowers by the lake</figcaption>
+                </figure>
+
+                <figure class="gallery-item"
+                    onmouseover="upDate(this.querySelector('img'))"
+                    onmouseleave="undo()"
+                    onfocus="upDate(this.querySelector('img'))"
+                    onblur="undo()">
+                    <img src="images/img6.jpg" alt="Palm trees on a sandy beach beneath a bright blue sky with white clouds.">
+                    <figcaption>Tropical beach</figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Accessible Interactive Photo Gallery</p>
+    </footer>
+</body>
+</html>
